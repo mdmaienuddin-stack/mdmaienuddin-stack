@@ -3,6 +3,8 @@
 
 I built a private beta that compares supplier quotes by what the buyer would actually pay. A quote can look cheapest until transport, installation, or another separately charged item is added.
 
+![CostUnfold's real private beta with fictional quotes](../media/costunfold-comparison.jpg)
+
 ![Illustrated CostUnfold demo walkthrough](../media/costunfold-walkthrough.png)
 
 ## Worked demo (fictional quotes)
